@@ -12,7 +12,7 @@ An interactive, high-performance portfolio website built for **Janardhan Devaral
 
 ## 🚀 Live Links & Repositories
 
-- 🌐 **Official Live Website**: [https://janardhan-devarala-portfolio.netlify.app](https://janardhan-devarala-portfolio.netlify.app)
+- 🌐 **Official Live Website**: [https://janardhan-devarala-portfolio.netlify.app](https://janardhan-devarala.netlify.app)
 - 🐙 **GitHub Repository**: [https://github.com/janardhan-d/Portfolio](https://github.com/janardhan-d/Portfolio)
 - 💻 **Local Dev Server**: `http://localhost:3000/`
 - 🗄️ **Backend Database API**: `http://localhost:5000/api/stats`
